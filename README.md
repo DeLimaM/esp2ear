@@ -67,3 +67,7 @@ aid's decoder must receive every frame that was encoded.
 The ASHA sequence and the handling of two aids come from BT_aides by Jose Luu (MIT). The behaviour of Oticon aids comes
 from the oticon-connect and Pico-ASHA projects. `components/g722` is the encoder of
 [libg722](https://github.com/sippy/libg722), see its LICENSE.
+
+## Licence
+
+MIT: [LICENSE](LICENSE).
